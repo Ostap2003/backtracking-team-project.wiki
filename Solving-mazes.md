@@ -55,3 +55,5 @@ while current_position != exit_position:
 *ooo*
 *o*o*
 ```
+**так виглядає пройдений лабіринт з файлу ```maze3.txt```** з використанням бібліотеки turtle:
+![img of maze with found path](https://github.com/Ostap2003/backtracking-team-project/main/img/maze_solution.png)
